@@ -2,13 +2,13 @@ The `ButtplugManager` class maintains a list of connected devices through its `D
 
 # Scanning for Devices
 
-To allow devices to connect, you'll need to call the `StartScanning` function. After being called, compatible devices will automatically start to connect, triggering the `OnDeviceAdded` and `OnDevicesChanged` events.
+To allow devices to connect, you'll need to call the `StartScanning` function. After being called, compatible devices will automatically start to connect, triggering the `OnDeviceAdded` and `OnDevicesUpdated` events.
 
 To prevent additional devices from connecting, you can call `StopScanning`.
 
 # Device Connection Events
 
-* `OnDevicesChanged()` - called when a device connects or disconnects from the server, or otherwise changes
+* `OnDevicesUpdated()` - called when a device connects or disconnects from the server, or otherwise changes
 * `OnDeviceAdded(FButtplugDevice Device)` - called when a device connects to the server
 * `OnDeviceRemoved(int32 DeviceIndex)` - called when a device disconnects from the server
 
